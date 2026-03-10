@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Hreflang Pro",
+  "version": "2.0.0",
+  "description": "All-in-one hreflang cluster health checker. Scans HTML, HTTP headers & sitemaps. Validates, scores, and shows you exactly how to fix issues.",
+  "author": "Glass Atlas — https://www.glassatlas.com",
+  "homepage_url": "https://www.glassatlas.com",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
